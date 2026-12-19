@@ -15,10 +15,10 @@ https://lalvarezmat.github.io/graficos-segunda/ultimo/modelo.html
 | Imagen | Contenido |
 |---|---|
 | `puntos_previstos.png` | 2ª División: puntos actuales y previstos a final de liga de los 22 equipos, con la barra del 90 % de los escenarios |
-| `resultados_jornadas.png` | 2ª División: resultado de cada equipo en cada jornada (ganado, empatado, perdido o aún no ha jugado), en el orden del gráfico de puntos. Desde el 19/12/2026 |
+| `resultados_jornadas.png` | 2ª División: resultado de cada equipo en las últimas 15 jornadas (ganado, empatado, perdido o aún no ha jugado), en el orden del gráfico de puntos. Desde el 19/12/2026 |
 | `ascenso_descenso.png` | 2ª División: puestos posibles (90 % de los escenarios) y probabilidad de ascenso directo, playoff y descenso de los 22 equipos |
 | `puntos_previstos_primera.png` | 1ª División: puntos actuales y previstos de los 20 equipos |
-| `resultados_jornadas_primera.png` | 1ª División: resultado de cada equipo en cada jornada. Desde el 19/12/2026 |
+| `resultados_jornadas_primera.png` | 1ª División: resultado de cada equipo en las últimas 15 jornadas (con los partidos adelantados). Desde el 19/12/2026 |
 | `titulo_descenso_primera.png` | 1ª División: puestos posibles (90 %) y probabilidad de ser campeón, de quedar entre los 4 primeros (Champions) y de descenso |
 | `index.html` | Página con las imágenes anteriores, en ese orden |
 | `modelo.html` | Informe divulgativo (solo en `ultimo/`) |
